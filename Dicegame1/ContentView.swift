@@ -1,0 +1,24 @@
+//
+//  ContentView.swift
+//  Dicegame1
+//
+//  Created by 陳家和 on 2026/4/18.
+//
+
+import SwiftUI
+
+struct ContentView: View {
+    var body: some View {
+        VStack {
+            Image(systemName: "globe")
+                .imageScale(.large)
+                .foregroundStyle(.tint)
+            Text("Hello, world!")
+        }
+        .padding()
+    }
+}
+
+#Preview {
+    ContentView()
+}
