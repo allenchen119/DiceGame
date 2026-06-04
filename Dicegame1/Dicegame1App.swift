@@ -1,14 +1,14 @@
 //
-//  Dicegame1App.swift
-//  Dicegame1
+//  DiceGameApp.swift
+//  DiceGame
 //
-//  Created by 陳家和 on 2026/4/18.
+//  Created by 陳家和 on 2026/4/16.
 //
 
 import SwiftUI
 
 @main
-struct Dicegame1App: App {
+struct DiceGameApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

@@ -1,14 +1,14 @@
 //
-//  Dicegame1Tests.swift
-//  Dicegame1Tests
+//  DiceGameTests.swift
+//  DiceGameTests
 //
-//  Created by 陳家和 on 2026/4/18.
+//  Created by 陳家和 on 2026/4/16.
 //
 
 import Testing
-@testable import Dicegame1
+@testable import DiceGame
 
-struct Dicegame1Tests {
+struct DiceGameTests {
 
     @Test func example() async throws {
         // Write your test here and use APIs like `#expect(...)` to check expected conditions.

@@ -1,13 +1,13 @@
 //
-//  Dicegame1UITestsLaunchTests.swift
-//  Dicegame1UITests
+//  DiceGameUITestsLaunchTests.swift
+//  DiceGameUITests
 //
-//  Created by 陳家和 on 2026/4/18.
+//  Created by 陳家和 on 2026/4/16.
 //
 
 import XCTest
 
-final class Dicegame1UITestsLaunchTests: XCTestCase {
+final class DiceGameUITestsLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true

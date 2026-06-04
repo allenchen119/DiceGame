@@ -1,13 +1,13 @@
 //
-//  Dicegame1UITests.swift
-//  Dicegame1UITests
+//  DiceGameUITests.swift
+//  DiceGameUITests
 //
-//  Created by 陳家和 on 2026/4/18.
+//  Created by 陳家和 on 2026/4/16.
 //
 
 import XCTest
 
-final class Dicegame1UITests: XCTestCase {
+final class DiceGameUITests: XCTestCase {
 
     override func setUpWithError() throws {
         // Put setup code here. This method is called before the invocation of each test method in the class.
